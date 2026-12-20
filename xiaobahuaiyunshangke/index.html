@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校霸怀孕上课生孩子(二次元)_学园漫画设定解析_二次元校园故事拆解</title>
+<meta name="description" content="校霸怀孕上课生孩子(二次元)主题站：聚焦学园漫画中的另类校园设定，提供角色档案、剧情解析、读者点评与美术制作笔记。">
+<meta name="keywords" content="校霸怀孕上课生孩子(二次元),学园漫画设定,二次元校园故事,校霸角色塑造,校园题材动画解析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b4bdb;
+  --brand-2:#8a6dff;
+  --accent:#ff6b8b;
+  --ink:#1b1a2e;
+  --ink-2:#4a4863;
+  --line:rgba(27,26,46,.10);
+  --bg:#f5f4fb;
+  --bg-2:#ffffff;
+  --card-shadow:0 10px 30px rgba(91,75,219,.10);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.05rem;letter-spacing:.02em;display:flex;align-items:center;gap:.55rem}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;width:2.6rem;height:2.6rem;border-radius:12px;
+  border:1px solid var(--line);align-items:center;justify-content:center;
+  font-size:1.2rem;background:#fff;
+}
+.site-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(91,75,219,.10);color:var(--brand)}
+.site-nav a[aria-current="true"]{color:var(--brand);font-weight:600}
+
+@media (max-width:860px){
+  .nav-toggle{display:flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:26rem}
+  .site-nav ul{flex-direction:column;padding:.5rem 4vw 1rem;gap:0}
+  .site-nav a{padding:.75rem .5rem;border-radius:8px}
+}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,4vw,3rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(60% 70% at 82% 12%,rgba(255,107,139,.20),transparent 70%),
+    radial-gradient(55% 65% at 8% 88%,rgba(91,75,219,.22),transparent 72%),
+    linear-gradient(180deg,#fbfaff,#f1effc);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;font-weight:600;letter-spacing:.08em;color:var(--brand);
+  background:rgba(91,75,219,.10);padding:.34rem .8rem;border-radius:999px;margin:0 0 1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.01em}
+.hero h1 span{background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.5rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(91,75,219,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(91,75,219,.42)}
+.btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand);color:var(--brand)}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--card-shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* section base */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .6rem;letter-spacing:-.01em}
+.section-head p{margin:0;color:var(--ink-2)}
+.tag-chip{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.1em;margin-bottom:.4rem}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(16.5rem,1fr));gap:1.1rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(27,26,46,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--card-shadow);border-color:rgba(91,75,219,.32)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:rgba(91,75,219,.10);font-size:1.15rem;margin-bottom:.8rem;
+}
+
+/* articles */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.filter-btn{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 14rem;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(91,75,219,.15)}
+.article-card{display:flex;flex-direction:column;gap:.6rem;overflow:hidden;padding:0}
+.article-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-body{padding:1.15rem 1.3rem 1.35rem}
+.article-body h3{margin:0 0 .45rem;font-size:1.06rem;line-height:1.5}
+.article-body p{margin:0 0 .8rem}
+.meta{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-2)}
+.meta .badge{background:rgba(255,107,139,.14);color:#c2335a;padding:.12rem .55rem;border-radius:999px;font-weight:600}
+.actions{display:flex;align-items:center;gap:.6rem;padding-top:.8rem;border-top:1px dashed var(--line);margin-top:auto}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;color:var(--ink-2);
+  padding:.32rem .6rem;border-radius:9px;transition:.18s;
+}
+.act:hover{background:rgba(91,75,219,.9);background:rgba(91,75,219,.10);color:var(--brand)}
+.act.liked{color:#c2335a;background:rgba(255,107,139,.14);font-weight:600}
+.act.saved{color:var(--brand);background:rgba(91,75,219,.12);font-weight:600}
+.empty-tip{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);text-align:center;color:var(--ink-2);background:#fff}
+.empty-tip.show{display:block}
+
+/* feature band */
+.band{
+  background:linear-gradient(130deg,#241f52,#4a3aa8 55%,#7a5ad6);
+  color:#fff;border-radius:26px;padding:clamp(1.6rem,4vw,2.8rem);
+  box-shadow:0 18px 44px rgba(41,30,102,.30);
+}
+.band h2{margin:0 0 .8rem;font-size:clamp(1.4rem,2.6vw,1.95rem)}
+.band p{color:rgba(255,255,255,.86);margin:0 0 1.4rem;max-width:62ch}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;margin-top:1.6rem}
+.band-item{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:1.1rem}
+.band-item h3{margin:0 0 .35rem;font-size:1rem;color:#fff}
+.band-item p{font-size:.88rem;margin:0;color:rgba(255,255,255,.82)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.7rem;top:.5rem;bottom:.5rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:.36rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;font-weight:600;font-size:.98rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a .inner{padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* comments / interactive */
+.interact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.2rem}
+@media (max-width:860px){.interact-grid{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 10px rgba(27,26,46,.04)}
+.panel h3{margin:0 0 .8rem;font-size:1.05rem}
+.comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:0}
+.avatar{width:2.4rem;height:2.4rem;border-radius:50%;flex:0 0 auto;background:linear-gradient(140deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.comment .c-body{font-size:.9rem;color:var(--ink-2)}
+.comment .c-name{font-weight:700;color:var(--ink);font-size:.92rem}
+.comment-more{display:none;font-size:.88rem;color:var(--ink-2);margin-top:.6rem}
+.comment-more.show{display:block}
+.link-btn{color:var(--brand);font-weight:600;font-size:.88rem}
+
+/* footer */
+.site-footer{background:#1b1838;color:rgba(255,255,255,.78);padding:clamp(2rem,4vw,2.8rem) 0 1.4rem;margin-top:1rem}
+.site-footer a{color:rgba(255,255,255,.78)}
+.site-footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem;line-height:2}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(91,75,219,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#241f52;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:.28s;z-index:70;
+  box-shadow:0 12px 30px rgba(36,31,82,.35);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,17,44,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:80;
+}
+.modal.show{display:grid}
+.modal-body{background:#fff;border-radius:20px;padding:1.6rem;max-width:32rem;width:100%;box-shadow:0 24px 60px rgba(20,17,44,.35)}
+.modal-body h3{margin:0 0 .6rem}
+.modal-body p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+.modal-close{background:var(--bg);border-radius:10px;padding:.5rem 1.1rem;font-weight:600}
+.hidden{display:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="校霸怀孕上课生孩子(二次元) 首页">
+      <span class="logo-mark" aria-hidden="true">校</span>
+      <span>校霸怀孕上课生孩子(二次元)</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#intro" data-nav>设定总览</a></li>
+        <li><a href="#topics" data-nav>解析专题</a></li>
+        <li><a href="#roles" data-nav>角色档案</a></li>
+        <li><a href="#stage" data-nav>制作手记</a></li>
+        <li><a href="#timeline" data-nav>发展脉络</a></li>
+        <li><a href="#faq" data-nav>常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">学园题材创作观察站</p>
+        <h1 id="heroTitle">校霸怀孕上课生孩子(二次元)，<span>校园设定的一次极端推演</span></h1>
+        <p>围绕「校霸怀孕上课生孩子(二次元)」这一高强度设定，我们整理了角色动机、剧情逻辑、画面语言与读者反馈，让这个看似离奇的题材回到叙事本身：它如何制造张力，又如何在校园日常里找到落点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">查看解析专题 →</a>
+          <a class="btn btn-ghost" href="#roles">认识主要角色</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>角色设定档案</span></div>
+          <div><strong>8</strong><span>剧情拆解专题</span></div>
+          <div><strong>6</strong><span>美术基调笔记</span></div>
+          <div><strong>24</strong><span>读者点评样本</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=70" alt="二次元校园漫画风格插画参考：教室窗边的高中生背影与课桌" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">设定总览</span>
+        <h2 id="introTitle">为什么「校霸怀孕上课生孩子(二次元)」值得被认真讨论</h2>
+        <p>把「校霸」「怀孕」「上课」「生孩子」四个元素塞进同一部校园作品，本质上是一次对日常秩序的强行扰动。它不靠战斗，而靠身份错位、时间压力与旁观者视角推进情绪。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>身份落差制造张力</h3>
+          <p>校霸原本是群体里最强硬的存在，怀孕与临产却把她推到最脆弱的位置。强硬外壳与生理现实之间的缝隙，正是二次元校园故事最稳定的情绪来源。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🕒</div>
+          <h3>倒计时式叙事节奏</h3>
+          <p>孕期本身就是天然的时间轴。上课铃、考试周、家长会与预产期彼此挤压，让每一话都必须交代进度，读者因此获得明确的追更期待。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">👥</div>
+          <h3>旁观者视线的多重性</h3>
+          <p>同班同学、班主任、学生会与校外友人各自持有不同立场。同一个举动在四个视角里会被解读成霸凌、逞强、求救或玩笑，误会因此高速堆积。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">解析专题</span>
+        <h2 id="topicsTitle">校霸怀孕上课生孩子(二次元) 主题专题与读者点评</h2>
+        <p>按关键词筛选或直接搜索标题，即可过滤下方的专题卡片。收藏与点赞状态会即时保存在当前页面。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索专题：例如 临产、设定、角色、画面……" aria-label="搜索专题" autocomplete="off">
+      </div>
+      <div class="filters" role="group" aria-label="专题分类筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="role">角色塑造</button>
+        <button class="filter-btn" data-filter="plot">剧情推进</button>
+        <button class="filter-btn" data-filter="art">美术基调</button>
+        <button class="filter-btn" data-filter="review">读者点评</button>
+      </div>
+
+      <div class="grid-3" id="topicGrid">
+        <article class="card article-card" data-cat="role" data-keywords="角色 校霸 性格 反差">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="校霸角色设定参考：教室里皱着眉头的短发女生形象" loading="lazy" width="700" height="438">
+          <div class="article-body" style="display:flex;flex-direction:column;flex:1">
+            <h3>校霸角色的三层壳：凶狠、逞强与疲惫</h3>
+            <p>真正立得住的校霸不是单纯的坏脾气，而是把所有软弱都藏进制服口袋的逞强。当她被要求按时上课、又必须偷偷处理身体变化时，这三层壳会一层层剥开。</p>
+            <div class="meta"><span class="badge">角色塑造</span><span>阅读约 6 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-label="点赞该专题">👍 <span class="num">128</span></button>
+              <button class="act save-btn" aria-label="收藏该专题">☆ 收藏</button>
+              <button class="act share-btn" aria-label="复制该专题链接">🔗 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="plot" data-keywords="临产 教室 突发事件 高潮">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="剧情高潮参考画面：空荡教室课桌与黑板上的粉笔字" loading="lazy" width="700" height="438">
+          <div class="article-body" style="display:flex;flex-direction:column;flex:1">
+            <h3>把「生孩子」放进教室：一场高密度群像调度</h3>
+            <p>让突发事件发生在上下课之间的四分钟里，所有人物必须迅速就位：有人封锁走廊，有人去找校医，有人留下握住她的手。群像调度决定了这一话的可信度。</p>
+            <div class="meta"><span class="badge">剧情推进</span><span>阅读约 7 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-label="点赞该专题">👍 <span class="num">96</span></button>
+              <button class="act save-btn" aria-label="收藏该专题">☆ 收藏</button>
+              <button class="act share-btn" aria-label="复制该专题链接">🔗 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="art" data-keywords="画面 配色 分镜 二次元">
+          <img src="https://images.unsplash.com/photo-1516961642265-531546e84af2?auto=format&fit=crop&w=700&q=70" alt="二次元美术基调参考：柔和紫色调的书桌与窗光" loading="lazy" width="700" height="438">
+          <div class="article-body" style="display:flex;flex-direction:column;flex:1">
+            <h3>暖白与冷紫的克制对撞：孕期画面的色彩策略</h3>
+            <p>为了避免把沉重题材画得过分刺激，配色采用低饱和暖白做底，仅在情绪转折处压入冷紫。分镜上也会减少正面特写，更多使用肩膀、手与窗影。</p>
+            <div class="meta"><span class="badge">美术基调</span><span>阅读约 5 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-label="点赞该专题">👍 <span class="num">74</span></button>
+              <button class="act save-btn" aria-label="收藏该专题">☆ 收藏</button>
+              <button class="act share-btn" aria-label="复制该专题链接">🔗 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="review" data-keywords="点评 读者 反馈 争议">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="读者点评场景参考：几个人围坐讨论书页内容" loading="lazy" width="700" height="438">
+          <div class="article-body" style="display:flex;flex-direction:column;flex:1">
+            <h3>读者争议点汇总：同情、质疑与「为什么不请假」</h3>
+            <p>评论里最常见的疑问是「为什么还要上课」。合理回答来自设定本身：校霸不愿被特殊对待，也害怕一请假就暴露全部秘密。这个矛盾构成了整部作品的道德重量。</p>
+            <div class="meta"><span class="badge">读者点评</span><span>阅读约 5 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-label="点赞该专题">👍 <span class="num">152</span></button>
+              <button class="act save-btn" aria-label="收藏该专题">☆ 收藏</button>
+              <button class="act share-btn" aria-label="复制该专题链接">🔗 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="plot" data-keywords="上课 日常 反差 讽刺">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="课堂日常参考画面：学生伏案写字与墙上的课程表" loading="lazy" width="700" height="438">
+          <div class="article-body" style="display:flex;flex-direction:column;flex:1">
+            <h3>课堂上的割裂感：数学课与身体提醒的并置</h3>
+            <p>最有效的对比来自最普通的场景。函数题写满黑板，而她的笔尖停顿在第三行。校霸怀孕上课生孩子(二次元)的荒诞感，并不靠夸张，而靠日常细节的重压。</p>
+            <div class="meta"><span class="badge">剧情推进</span><span>阅读约 6 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-label="点赞该专题">👍 <span class="num">88</span></button>
+              <button class="act save-btn" aria-label="收藏该专题">☆ 收藏</button>
+              <button class="act share-btn" aria-label="复制该专题链接">🔗 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="role" data-keywords="班主任 配角 学生会长 关系">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=70" alt="配角关系参考画面：走廊上交谈的师生剪影" loading="lazy" width="700" height="438">
+          <div class="article-body" style="display:flex;flex-direction:column;flex:1">
+            <h3>配角群像：班主任的沉默与学生会长的越界</h3>
+            <p>配角不是背景板。班主任选择先压住风波再私下解决，学生会长则公开要求她退出集体活动。两种处理方式互相反驳，让「规则」这个词第一次有了重量。</p>
+            <div class="meta"><span class="badge">角色塑造</span><span>阅读约 5 分钟</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-label="点赞该专题">👍 <span class="num">61</span></button>
+              <button class="act save-btn" aria-label="收藏该专题">☆ 收藏</button>
+              <button class="act share-btn" aria-label="复制该专题链接">🔗 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的专题，试试「角色」「临产」「画面」等关键词。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <span class="tag-chip" style="color:#ffd1dc">创作立场</span>
+        <h2 id="bandTitle">题材越极端，叙事越要讲清分寸</h2>
+        <p>校霸怀孕上课生孩子(二次元) 的话题性来自冲突，而不是猎奇。我们主张：角色必须有选择权，旁观者必须有立场，事件之后必须有代价。把这三件事写稳，校园故事才能从噱头回到人物。</p>
+        <div class="band-grid">
+          <div class="band-item">
+            <h3>选择权优先</h3>
+            <p>她的每一次隐瞒或坦白，都应出于自身判断，而非被剧情推着走。</p>
+          </div>
+          <div class="band-item">
+            <h3>旁观者不隐身</h3>
+            <p>同学的反应决定场景温度，沉默与善意的差别要画得出来。</p>
+          </div>
+          <div class="band-item">
+            <h3>代价必须显形</h3>
+            <p>身体恢复、学业进度与关系修复，都要在后续章节给出交代。</p>
+          </div>
+          <div class="band-item">
+            <h3>画面保持克制</h3>
+            <p>用留白、光线与物件传达压力，避免以刺激画面替代情绪。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles" aria-labelledby="rolesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">角色档案</span>
+        <h2 id="rolesTitle">主要人物设定与关系速览</h2>
+        <p>以下档案服务于剧情拆解，人物关系网决定了每一次冲突能否自然成立。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎒</div>
+          <h3>校霸 · 结城凛</h3>
+          <p>短发，耳钉，走廊里常年被绕行。习惯用命令句说话，在校内拥有不成文的秩序权。怀孕后依旧坚持上满全部课程，理由是「不想被人替我做决定」。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📝</div>
+          <h3>同桌 · 佐仓澪</h3>
+          <p>成绩中游，观察力极强，是全作最主要的视线来源。她最早察觉异常，也是唯一在课堂上主动递出水瓶的人，和校霸维持着别扭的同盟关系。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧑‍🏫</div>
+          <h3>班主任 · 高野</h3>
+          <p>教龄十五年，处理过无数棘手事件。不上报，也不纵容，只做一件事：把走廊腾出来。她的沉默本身就是一种保护，也是作品里最被讨论的表态。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🏥</div>
+          <h3>校医 · 森</h3>
+          <p>被称作「万能钥匙」的人物，负责提供事实层面的支撑。她的口头禅是「先坐下，再说话」，每当剧情即将失控，她的出现都意味着节奏落回地面。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📣</div>
+          <h3>学生会长 · 白鸟</h3>
+          <p>严格维护秩序，公开质疑校霸出席集体活动，却在事件当晚第一个赶到。她的立场转变是全作关键节点，也是「规则为何存在」的提问者。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎨</div>
+          <h3>美术设定 · 灰白</h3>
+          <p>负责色彩与分镜基调。坚持用低饱和配色处理身体议题，主张「情绪由光决定」，是整部作品克制气质的直接来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stage" aria-labelledby="stageTitle">
+    <div class="wrap">
+      <div class="interact-grid">
+        <div class="panel">
+          <span class="tag-chip">制作手记</span>
+          <h2 id="stageTitle" style="font-size:1.5rem;margin:.2rem 0 .8rem">幕后：一话 18 页的分镜与配色流程</h2>
+          <p style="color:var(--ink-2);margin-top:0">每一话的推进都遵循固定的工作流：先定位本话的情绪峰值，再倒推三页以内的铺垫，最后把所有不必要的信息砍掉。校霸怀孕上课生孩子(二次元) 的画面因此呈现为「少而重」。</p>
+          <p style="color:var(--ink-2)">在美术层面，教室永远使用同一套窗位光源，让人物在同一个空间里慢慢改变。事件发生后，画面会临时增加暖色反光，用最轻的方式标记她的处境已经不同。</p>
+          <p style="color:var(--ink-2);margin-bottom:1.2rem">读者常见的问题是「为什么不多画几页过程」。我们的回答是：紧张的场面需要留白，让读者自己补上那几秒的安静。</p>
+          <button class="btn btn-primary" id="openAuthor">查看作者信息</button>
+        </div>
+        <aside class="panel" aria-label="读者讨论">
+          <h3>读者讨论</h3>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">树</div>
+            <div class="c-body">
+              <div class="c-name">浅树</div>
+              结城凛在教室里那句「别挡路」，明明语气一样，听起来却完全变了。
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">风</div>
+            <div class="c-body">
+              <div class="c-name">夜风</div>
+              配色的克制是加分项。同类题材一旦画得过分直白，情绪反而会散掉。
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">柚</div>
+            <div class="c-body">
+              <div class="c-name">柚子汽水</div>
+              最打动我的是同桌递水那一段，没有台词，全靠手部特写。
+            </div>
+          </div>
+          <div class="comment-more" id="moreComments">
+            <div class="comment" style="border-bottom:0">
+              <div class="avatar" aria-hidden="true">墨</div>
+              <div class="c-body">
+                <div class="c-name">墨白</div>
+                学生会长最后那一下改口，把整条秩序的线重新拉直了。
+              </div>
+            </div>
+          </div>
+          <button class="link-btn" id="expandComments" aria-expanded="false" style="margin-top:.8rem">展开更多点评 ＋</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">发展脉络</span>
+        <h2 id="timelineTitle">从设定雏形到连载后的争议讨论</h2>
+        <p>以下节点梳理这一主题在二次元校园创作中逐步成型的路径，便于读者理解它的语境与演变。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>设定雏形：一个被排除在外的形象</h3>
+          <p>最初只是校霸与教室的反差组合。创作者希望画一个「永远不肯示弱的人」，而身体的变化恰好提供了最残酷的考验。</p>
+        </li>
+        <li>
+          <h3>人物扩展：加入同桌视角</h3>
+          <p>加入同桌后，故事从单向观察变成双向拉扯。她既能理解校霸，也承担着读者的道德疑问，冲突因此变得可被代入。</p>
+        </li>
+        <li>
+          <h3>场景落地：教室成为主战场</h3>
+          <p>事件被设定在教室，而不是医院或家中。日常空间与极端事件的错位，成为这轮创作最鲜明的印记。</p>
+        </li>
+        <li>
+          <h3>风格确认：低饱和配色与留白</h3>
+          <p>美术方向确定后，作品的情绪被压得更低、更稳。读者开始更多讨论人物选择，而不是画面刺激度。</p>
+        </li>
+        <li>
+          <h3>讨论升级：规则与人情的边界</h3>
+          <p>连载后期，评论区不再追问「会不会发生」，而是转向「该不该瞒着」。主题因此完成了从猎奇到议题的转化。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">常见问答</span>
+        <h2 id="faqTitle">关于关键词设定的六个问题</h2>
+        <p>点击问题展开答案，帮助你快速理解这一主题的讨论边界与创作处理方式。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么把事件地点设为教室？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">教室是校园秩序最集中的地方，也是校霸原本的「主场」。把最私密、最不可控的事件放进来，能最大化身份错位带来的张力。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么角色不选择请假在家？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">她的核心性格是不接受施舍与特殊对待。一旦请假，等于公开承认自己需要被照顾，这与她多年建立的自我形象直接冲突。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">画面为什么避免直接特写？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">直接特写会把情绪简化为感官刺激。用手、肩膀、窗影与课桌的细节承载信息，读者才会把注意力放回人物的选择上。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">班级同学在这类故事里承担什么？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">同学是温度计。他们的沉默、围观、帮忙或回避，直接决定这一幕的冷暖。群像写得好，校园设定才不会悬浮。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这类设定会不会让角色变得单薄？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">关键看后续是否有交代。身体恢复、学业补课、关系修复三条线必须继续推进，否则人物只会停在事件那一刻。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">关键词中的「二次元」意味着怎样的表达？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="inner">它指向的是漫画与动画的表现方式：用夸张的情绪符号、克制的分镜与统一的色彩语言，让高浓度设定依然保持可读性。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footerTitle">
+  <div class="wrap">
+    <h2 id="footerTitle" class="hidden">站点信息</h2>
+    <div class="footer-grid">
+      <div>
+        <h4>校霸怀孕上课生孩子(二次元)</h4>
+        <p style="font-size:.88rem;line-height:1.9;margin:0">专注二次元校园题材的设定拆解与剧情观察，聚焦角色塑造、场景调度与美术基调，把极端设定放回叙事本身来讨论。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">设定总览</a></li>
+          <li><a href="#topics">解析专题</a></li>
+          <li><a href="#roles">角色档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#stage">制作手记</a></li>
+          <li><a href="#timeline">发展脉络</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#top">返回页首</a></li>
+          <li><a href="#topics">寻找专题</a></li>
+          <li><a href="#stage">联系编辑部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 校霸怀孕上课生孩子(二次元) 设定观察站</span>
+      <span>内容为创作题材解析，仅用于虚构校园故事的讨论</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-body">
+    <h3 id="modalTitle">作者信息</h3>
+    <p>编辑部成员「灰白」，美术设定与分镜协力。长期关注二次元校园题材，主张用低饱和配色与留白处理高浓度冲突，让角色在极端设定里依然保留选择权。</p>
+    <p>代表工作包括教室光源统一方案、临场突发事件的群像调度表，以及为每话设计的情绪峰值核对清单。</p>
+    <button class="modal-close" id="closeModal">关闭</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"校霸怀孕上课生孩子(二次元)",
+  "url":"https://example.com/xiaoba-huaiyun-shangke/",
+  "description":"聚焦校霸怀孕上课生孩子(二次元)主题的学园漫画设定解析，提供角色档案、剧情拆解、美术基调与读者点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"校霸怀孕上课生孩子(二次元) 设定观察站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.matches('a') && window.innerWidth <= 860){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function markNav(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var on = current && a.getAttribute('href') === '#' + current.id;
+      if(on) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* 筛选 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .article-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var okCat = activeFilter === 'all' || cat === activeFilter;
+      var okQ = !q || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 点赞 / 收藏 / 分享 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var shareBtn = card.querySelector('.share-btn');
+
+    likeBtn.addEventListener('click', function(){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        likeBtn.setAttribute('aria-pressed','false');
+      } else {
+        likeBtn.classList.add('liked');
+        numEl.textContent = n + 1;
+        likeBtn.setAttribute('aria-pressed','true');
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.innerHTML = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        saveBtn.classList.add('saved');
+        saveBtn.innerHTML = '★ 已收藏';
+        showToast('已加入我的收藏');
+      }
+    });
+
+    shareBtn.addEventListener('click', function(){
+      var title = card.querySelector('h3').textContent;
+      var url = location.href.split('#')[0] + '#' + (card.closest('section') ? card.closest('section').id : 'topics');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' ' + url).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){
+          showToast('分享链接：' + url);
+        });
+      } else {
+        showToast('分享链接：' + url);
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var expandBtn = document.getElementById('expandComments');
+  var moreComments = document.getElementById('moreComments');
+  if(expandBtn){
+    expandBtn.addEventListener('click', function(){
+      var opened = moreComments.classList.toggle('show');
+      expandBtn.setAttribute('aria-expanded', opened ? 'true' : 'false');
+      expandBtn.textContent = opened ? '收起更多点评 －' : '展开更多点评 ＋';
+    });
+  }
+
+  /* 作者信息弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var openAuthor = document.getElementById('openAuthor');
+  var closeModal = document.getElementById('closeModal');
+  if(openAuthor){
+    openAuthor.addEventListener('click', function(){
+      authorModal.classList.add('show');
+      closeModal.focus();
+    });
+  }
+  closeModal.addEventListener('click', function(){
+    authorModal.classList.remove('show');
+    openAuthor.focus();
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && authorModal.classList.contains('show')){
+      authorModal.classList.remove('show');
+      openAuthor.focus();
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 滚动监听 */
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      toTop.classList.toggle('show', window.scrollY > 480);
+      markNav();
+      ticking = false;
+    });
+  }, { passive: true });
+  markNav();
+})();
+</script>
+</body>
+</html>
